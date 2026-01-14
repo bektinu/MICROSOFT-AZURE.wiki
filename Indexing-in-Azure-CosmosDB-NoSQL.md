@@ -16,3 +16,39 @@ includedPaths
 fullTextIndexes
 Currently empty ([]). This is a placeholder for full-text search indexing, not yet natively supported in Cosmos DB NoSQL API as of the latest versions.
 
+
+PoC
+
+<img width="738" height="184" alt="image" src="https://github.com/user-attachments/assets/484d23d0-0843-4e58-9373-8753a0ff3b09" />
+<img width="489" height="290" alt="image" src="https://github.com/user-attachments/assets/2e1c0f48-00e9-4ba2-9f7a-78ab50d86c1d" />
+
+
+
+
+Index Hit Ratio = Index Hit Count / Retrieved Document Count
+                = 1 / 1
+                = 100%
+
+✅ Conclusion: Perfect index utilization — your query was able to retrieve 
+the document directly from the index, without scanning other fields or using the 
+full document body.
+•  RUs Used = Low (3–5 for indexed queries)
+Only use 2,82 RUs
+
+
+
+
+Scenario Setup: (No Index Hit)
+<img width="402" height="126" alt="image" src="https://github.com/user-attachments/assets/845a59d9-2ee9-4505-a5b7-d308cd31c224" />
+
+<img width="219" height="93" alt="image" src="https://github.com/user-attachments/assets/cdefb0d3-944d-4a5c-9421-da61ad7c2dae" />
+
+<img width="575" height="366" alt="image" src="https://github.com/user-attachments/assets/f877aa5c-42f8-4330-bd24-10b1040dc695" />
+
+
+
+Summary
+Index Hit Ratio 50%
+Lookup time 0 ms (but incomplete hit)
+
+
