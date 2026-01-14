@@ -13,3 +13,10 @@ The system will automatically delete items based on the TTL value (in seconds) y
 
 <img width="350" height="158" alt="image" src="https://github.com/user-attachments/assets/18cc5597-5902-4a6d-8fb8-fdb6b9af445e" />
 <img width="393" height="200" alt="image" src="https://github.com/user-attachments/assets/8c5259f4-dee6-4e6a-873f-c91affc80f28" />
+
+
+
+<img width="752" height="343" alt="image" src="https://github.com/user-attachments/assets/88e439e3-b319-43bc-899a-74da2e803b31" />
+
+Item Testing TTL sudah di delete automatic set 60 second. 
+
