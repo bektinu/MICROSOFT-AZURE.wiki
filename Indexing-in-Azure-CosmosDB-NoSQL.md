@@ -68,3 +68,16 @@ with Result :
 
 
 
+
+Composite Index part 2 :
+
+
+<img width="218" height="143" alt="image" src="https://github.com/user-attachments/assets/09425b39-c44c-4a95-9e25-d832a15376ee" />
+
+
+Result : 
+
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/99125f67-392a-416c-b33a-762acf3a924d" />
+
+<img width="390" height="104" alt="image" src="https://github.com/user-attachments/assets/0f0319ad-a0a0-4869-aee8-d2c9fbcb2e02" />
+
