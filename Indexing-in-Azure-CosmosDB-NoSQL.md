@@ -52,3 +52,19 @@ Index Hit Ratio 50%
 Lookup time 0 ms (but incomplete hit)
 
 
+
+
+Composite Index
+
+<img width="218" height="143" alt="image" src="https://github.com/user-attachments/assets/ec4ad129-dc4d-4b62-b8f0-8941de91fcb0" />
+
+
+<img width="613" height="294" alt="image" src="https://github.com/user-attachments/assets/28bbaafe-4188-4897-aec7-ec7728f57446" />
+
+
+with Result : 
+<img width="319" height="154" alt="image" src="https://github.com/user-attachments/assets/739a1861-1d03-46cd-9643-667d6475788e" />
+<img width="322" height="72" alt="image" src="https://github.com/user-attachments/assets/9e4c5263-4d0b-4b3f-ab62-7db784c2e08c" />
+
+
+
