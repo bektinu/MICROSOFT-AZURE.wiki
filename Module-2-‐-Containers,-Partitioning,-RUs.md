@@ -45,3 +45,8 @@ Optimization Tip: Efficient partitioning and indexing strategies reduce RU costs
 
 Simulation : https://cosmos.azure.com/capacitycalculator/ -- cost estimation
 
+
+Container 
+
+<img width="613" height="294" alt="image" src="https://github.com/user-attachments/assets/5da14298-d979-4953-99d6-9bccc54d12de" />
+
